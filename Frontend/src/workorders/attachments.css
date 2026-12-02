@@ -1,0 +1,12 @@
+.attachments-panel { margin-top:18px; }
+.attachments-upload { display:flex; flex-wrap:wrap; align-items:center; gap:12px; padding:18px 22px; border-bottom:1px solid #edf2f3; }
+.attachments-upload label { font-size:12px; font-weight:700; color:#36566b; }
+.attachments-upload input { max-width:100%; font-size:12px; color:#526f80; }
+.attachments-message,.attachments-error,.attachments-state { margin:16px 22px; font-size:13px; color:#61798b; }
+.attachments-message { color:#276b5c; }.attachments-error { color:#a33131; }
+.attachments-list { list-style:none; margin:0; padding:0 22px; }
+.attachments-list li { display:flex; justify-content:space-between; align-items:center; gap:15px; padding:15px 0; border-bottom:1px solid #edf2f3; }
+.attachments-list li:last-child { border:0; }
+.attachments-list a { color:#267f82; font-size:13px; font-weight:700; overflow-wrap:anywhere; }
+.attachments-list p { font-size:11px; }
+.attachments-list button { border:0; background:transparent; color:#a44b3e; cursor:pointer; font-size:12px; font-weight:700; }

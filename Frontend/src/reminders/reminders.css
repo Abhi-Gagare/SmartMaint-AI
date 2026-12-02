@@ -1,0 +1,19 @@
+.reminders-note { color:#61798b; font-size:13px; line-height:1.6; margin:0 0 20px; }
+.reminders-list { list-style:none; padding:0 22px; margin:0; }
+.reminders-list li { display:flex; justify-content:space-between; align-items:center; gap:16px; padding:20px 0; border-bottom:1px solid #edf2f3; }
+.reminders-list li:last-child { border:0; }
+.reminders-list h3 { margin:9px 0; font-size:15px; color:#18364e; }
+.reminders-list p { font-size:12px; line-height:1.65; }
+.reminders-tag { display:inline-block; padding:5px 8px; border-radius:4px; background:#edf4f8; color:#3d7088; font-size:11px; font-weight:700; }
+.reminders-tag.overdue { background:#fff0ed; color:#a74e3f; }
+.reminders-tag.due_today { background:#fff5e3; color:#98661f; }
+.reminders-error { padding:20px; color:#a33131; font-size:13px; }
+.reminders-error button { border:0; background:transparent; color:#267f82; font-weight:700; cursor:pointer; }
+.reminders-summary-state { padding:24px; font-size:13px; color:#718596; }
+.reminders-summary, .reminder-popover ul { list-style:none; padding:0; margin:0; }
+.reminders-summary li { border-bottom:1px solid #edf2f3; }
+.reminders-summary li a { padding:13px 24px; display:flex; flex-direction:column; gap:4px; }
+.reminders-summary li span, .reminder-popover li span { font-size:11px; color:#3d8589; }
+.reminders-summary li strong, .reminder-popover li strong { font-size:13px; color:#294a5d; }
+.reminder-popover li a { display:flex; flex-direction:column; gap:4px; padding:10px 0; border-top:1px solid #edf2f3; }
+@media(max-width:600px) { .reminders-list li { align-items:flex-start; flex-direction:column; } }

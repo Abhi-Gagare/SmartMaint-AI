@@ -1,0 +1,34 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Python caches and test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local database, backups and logs
+Backend/local-postgres/
+Backend/backups/
+Backend/.pg-init-password
+*.log
+
+# Local documentation and presentation exports
+docs/
+*.pdf
+
+# Editor and operating system files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

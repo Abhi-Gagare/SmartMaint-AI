@@ -1,0 +1,8 @@
+﻿.env
+__pycache__/
+.venv/
+*.pyc
+local-postgres/
+postgres.log
+.pg-init-password
+backups/

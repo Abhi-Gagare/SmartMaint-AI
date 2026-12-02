@@ -1,0 +1,8 @@
+.parts-list { list-style:none; margin:0; padding:0 22px; }
+.parts-list > li { display:flex; justify-content:space-between; gap:16px; padding:20px 0; border-bottom:1px solid #edf2f3; }
+.parts-list > li:last-child { border-bottom:0; }
+.parts-list h3 { margin:9px 0; font-size:15px; color:#1c3d52; }
+.parts-list p { font-size:12px; line-height:1.7; overflow-wrap:anywhere; }
+.parts-list a { color:#267f82; text-decoration:underline; }
+.parts-message { color:#276b5c; margin:16px 22px; font-size:13px; }
+@media(max-width:600px) { .parts-list > li { flex-direction:column; } }

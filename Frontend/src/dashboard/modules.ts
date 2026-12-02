@@ -1,0 +1,27 @@
+import { Activity, BellRing, Boxes, BrainCircuit, ChartNoAxesCombined, ClipboardList, LayoutDashboard, CalendarClock, Wrench, Package, ListChecks, FileWarning, PackagePlus, History, Users, Settings, CalendarDays, Building2, ShieldCheck, NotebookPen, Bell, UserRoundCheck, type LucideIcon } from 'lucide-react'
+export type Module = { id: string; path: string; label: string; shortLabel: string; description: string; icon: LucideIcon }
+export const modules: Module[] = [
+  { id:'overview', path:'/dashboard', label:'Dashboard & Overview', shortLabel:'Overview', description:'A clear view of your operations.', icon:LayoutDashboard },
+  { id:'monitoring', path:'/dashboard/monitoring', label:'Machine Monitoring', shortLabel:'Machine Monitoring', description:'Machine condition monitoring will be available here.', icon:Activity },
+  { id:'diagnosis', path:'/dashboard/diagnosis', label:'AI Fault Diagnosis', shortLabel:'AI Fault Diagnosis', description:'Fault diagnosis tools will be available here.', icon:BrainCircuit },
+  { id:'machines', path:'/dashboard/machines', label:'Machine Management', shortLabel:'Machines', description:'View your permitted machines.', icon:Boxes },
+  { id:'alerts', path:'/dashboard/alerts', label:'Machine Alerts', shortLabel:'Machine Alerts', description:'Machine alerts will be available here.', icon:BellRing },
+  { id:'work_orders', path:'/dashboard/maintenance', label:'Work Orders', shortLabel:'Work Orders', description:'View and manage work orders.', icon:ClipboardList },
+  { id:'calendar', path:'/dashboard/calendar', label:'Maintenance Calendar', shortLabel:'Maintenance Calendar', description:'View scheduled maintenance and work-order due dates.', icon:CalendarDays },
+  { id:'team_performance', path:'/dashboard/team-performance', label:'Team Workload', shortLabel:'Team Workload', description:'View current work assigned to active technicians.', icon:UserRoundCheck },
+  { id:'preventive', path:'/dashboard/preventive', label:'Preventive Maintenance', shortLabel:'Preventive Maintenance', description:'Manage recurring maintenance schedules.', icon:CalendarClock },
+  { id:'breakdowns', path:'/dashboard/breakdowns', label:'Breakdowns', shortLabel:'Breakdowns', description:'Record and review breakdowns and downtime.', icon:Wrench },
+  { id:'inventory', path:'/dashboard/inventory', label:'Inventory', shortLabel:'Inventory', description:'Manage spare parts and stock movements.', icon:Package },
+  { id:'reports', path:'/dashboard/reports', label:'Reports & Analytics', shortLabel:'Reports & Analytics', description:'View maintenance reports from your recorded data.', icon:ChartNoAxesCombined },
+  { id:'checklists', path:'/dashboard/checklists', label:'Checklists', shortLabel:'Checklists', description:'Review work-order checklists.', icon:ListChecks },
+  { id:'fault_reports', path:'/dashboard/fault-reports', label:'Fault Reporting', shortLabel:'Fault Reporting', description:'Report or review faults linked to work orders.', icon:FileWarning },
+  { id:'parts_requests', path:'/dashboard/parts-requests', label:'Parts Requests', shortLabel:'Parts Requests', description:'Request or issue parts for work orders.', icon:PackagePlus },
+  { id:'today', path:'/dashboard/today', label:"Today's Tasks", shortLabel:"Today's Tasks", description:'Work orders due today.', icon:CalendarDays },
+  { id:'job_notes', path:'/dashboard/job-notes', label:'Job Notes & Attachments', shortLabel:'Job Notes & Attachments', description:'Notes and attachments are available within work orders.', icon:NotebookPen },
+  { id:'notifications', path:'/dashboard/notifications', label:'Work Reminders', shortLabel:'Work Reminders', description:'View current assigned and due maintenance work.', icon:Bell },
+  { id:'task_history', path:'/dashboard/task-history', label:'My Task History', shortLabel:'My Task History', description:'Review completed or cancelled work orders.', icon:History },
+  { id:'users', path:'/dashboard/users', label:'Employee Management', shortLabel:'Employee Management', description:'Manage organization users.', icon:Users },
+  { id:'factories', path:'/dashboard/factories', label:'Factory Management', shortLabel:'Factories', description:'Manage factories and machine assignments.', icon:Building2 },
+  { id:'audit_logs', path:'/dashboard/audit-logs', label:'Audit Logs', shortLabel:'Audit Logs', description:'Audit log records are not implemented yet.', icon:ShieldCheck },
+  { id:'settings', path:'/dashboard/settings', label:'Organization Settings', shortLabel:'Settings', description:'Manage the organization name.', icon:Settings },
+]

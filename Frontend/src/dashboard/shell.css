@@ -1,0 +1,59 @@
+﻿/* Shared application shell. Module-specific styles remain in their existing files. */
+.dashboard-app, .dash-session { color: var(--ui-text); background: var(--ui-background); }
+.dashboard-app h1, .dashboard-app h2, .dash-session h1 { font-family: 'DM Sans', system-ui, sans-serif; letter-spacing: -.025em; }
+.dash-sidebar { width: 248px; padding: 0 12px; background: var(--ui-surface); border-color: var(--ui-border); transition: width .16s ease, transform .16s ease; }
+.dash-shell { margin-left: 248px; transition: margin-left .16s ease; }
+.dash-brand { height: 76px; min-height: 76px; font-family: 'DM Sans', system-ui, sans-serif; letter-spacing: -.04em; }
+.dash-brand-icon { flex: none; background: var(--ui-navy); }
+.dash-sidebar-label { font-size: 11px; letter-spacing: .09em; color: #748a9a; }
+.dash-sidebar nav { padding-bottom: 12px; }
+.dash-sidebar nav a { min-height: 44px; font-size: 13px; color: #536c7e; }
+.dash-sidebar nav a.is-active { background: #e7f4f2; color: #116f73; }
+.dash-sidebar nav a.is-active svg { color: #167f83; }
+.dash-nav-group a, .ui-icon-button, .dash-user-button, .dash-logout, .dash-workspace-chip { transition: color .16s ease, background-color .16s ease, border-color .16s ease; }
+.ui-icon-button { display: grid; place-items: center; flex: none; width: 42px; height: 42px; border: 0; border-radius: var(--ui-radius); background: transparent; color: #627b8c; cursor: pointer; }
+.ui-icon-button:hover { background: #eef5f5; color: var(--ui-navy); }
+.dash-sidebar-close { display: none; }
+.dash-sidebar-bottom { padding: 12px 5px 20px; }
+.dash-sidebar-bottom > .dash-workspace-link { display: flex; align-items: center; gap: 10px; min-height: 42px; margin: 0; padding: 8px; border-radius: var(--ui-radius); color: #537180; }
+.dash-workspace-link span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dash-workspace-link svg { flex: none; color: var(--ui-brand); }
+.dash-workspace-link:hover { background: #f0f7f6; }
+.dash-sidebar-help { padding: 8px; }
+.dash-sidebar-bottom > .dash-back-link { margin: 8px; }
+.dash-topbar { min-height: 72px; padding: 0 28px; background: rgba(255,255,255,.98); border-color: var(--ui-border); }
+.dash-top-left, .dash-top-actions { gap: 12px; }
+.dash-top-brand { font-family: 'DM Sans', system-ui, sans-serif; }
+.dash-search-wrap { height: 42px; background: #f7f9fa; border-color: var(--ui-border); }
+.dash-search-wrap:focus-within { border-color: #5aadb0; box-shadow: 0 0 0 3px #d8f0ee; }
+.dash-workspace-chip { display: inline-flex; align-items: center; gap: 8px; max-width: 180px; min-height: 40px; padding: 0 10px; border: 1px solid var(--ui-border); border-radius: var(--ui-radius); color: #526e7d; font-size: 12px; font-weight: 700; overflow: hidden; white-space: nowrap; }
+.dash-workspace-chip:hover { background: #f2f8f7; }
+.dash-workspace-chip svg, .dash-workspace-dot { flex: none; }
+.dash-workspace-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--ui-brand); }
+.dash-avatar { background: #e0f1ef; color: #176f74; }
+.dash-popover { border-radius: 10px; box-shadow: 0 16px 40px #17384a1c; }
+.dashboard-app :is(button, a, input):focus-visible { outline: 3px solid #238b91; outline-offset: 3px; }
+@media (min-width: 851px) {
+  .dashboard-app.is-sidebar-collapsed .dash-sidebar { display: flex; width: 72px; padding: 0 10px; }
+  .dashboard-app.is-sidebar-collapsed .dash-shell { margin-left: 72px; }
+  .is-sidebar-collapsed .dash-brand { justify-content: center; padding: 0; }
+  .is-sidebar-collapsed .dash-brand-copy, .is-sidebar-collapsed .dash-nav-text, .is-sidebar-collapsed .dash-sidebar-label, .is-sidebar-collapsed .dash-sidebar-help, .is-sidebar-collapsed .dash-back-link, .is-sidebar-collapsed .dash-workspace-link span { display: none; }
+  .is-sidebar-collapsed .dash-nav-group { padding-top: 8px; }
+  .is-sidebar-collapsed .dash-sidebar nav a { justify-content: center; padding: 12px; }
+  .is-sidebar-collapsed .dash-sidebar-bottom > .dash-workspace-link { justify-content: center; }
+}
+@media (max-width: 850px) {
+  .dash-shell { margin-left: 0; }
+  .dash-sidebar { width: 280px; max-width: 85vw; }
+  .dash-sidebar-close { display: grid; }
+}
+@media (max-width: 700px) { .dash-workspace-chip { display: none; } }
+@media (max-width: 600px) { .dash-topbar { padding: 0 12px; } .dash-top-left, .dash-top-actions { gap: 4px; } }
+@media (prefers-reduced-motion: reduce) { .dash-sidebar, .dash-shell, .dash-nav-group a, .ui-icon-button, .dash-user-button, .dash-logout, .dash-workspace-chip { transition: none; } }
+.dash-session-card > div { display: flex; justify-content: center; align-items: center; gap: 20px; flex-wrap: wrap; }
+.dash-session-card button { border: 0; border-radius: 7px; padding: 10px 16px; background: #173e57; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.dash-session-card button:focus-visible { outline: 3px solid #238b91; outline-offset: 3px; }
+
+/* Keep all navigation reachable on short screens without a visible scrollbar. */
+.dash-sidebar nav { scrollbar-width: none; -ms-overflow-style: none; }
+.dash-sidebar nav::-webkit-scrollbar { display: none; }

@@ -1,0 +1,23 @@
+﻿.dashboard-app, .dash-session {
+  --ui-navy: #153249;
+  --ui-brand: #167f83;
+  --ui-background: #f5f7fa;
+  --ui-surface: #fff;
+  --ui-text: #203a4d;
+  --ui-muted: #63798a;
+  --ui-border: #e4ebef;
+  --ui-success: #168568;
+  --ui-warning: #a86e15;
+  --ui-danger: #b74343;
+  --ui-radius: 8px;
+  --ui-space-1: 4px;
+  --ui-space-2: 8px;
+  --ui-space-3: 12px;
+  --ui-space-4: 16px;
+  --ui-space-6: 24px;
+  --ui-space-8: 32px;
+  --navy: var(--ui-navy);
+  --muted: var(--ui-muted);
+  --line: var(--ui-border);
+  --teal: var(--ui-brand);
+}

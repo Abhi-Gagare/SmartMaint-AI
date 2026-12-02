@@ -1,0 +1,14 @@
+.preventive-help { margin: 0 0 20px; color: #61798b; font-size: 13px; line-height: 1.6; }
+.preventive-form { margin-bottom: 22px; }
+.preventive-form-body { padding: 22px; }
+.preventive-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.preventive-wide, .preventive-machine-pages { grid-column: 1 / -1; }
+.preventive-machine-pages, .preventive-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.preventive-machine-pages { font-size: 12px; color: #61798b; }
+.preventive-machine-pages button, .preventive-actions button { border: 0; background: transparent; color: #267d86; cursor: pointer; font-weight: 700; font-size: 12px; padding: 4px; }
+.preventive-machine-pages button:disabled, .preventive-actions button:disabled { color: #a9b7bf; cursor: not-allowed; }
+.preventive-checkbox { display: flex; align-items: center; gap: 8px; color: #36566b; font-size: 13px; }
+.preventive-error, .preventive-success { margin: 16px 22px; font-size: 13px; color: #a33131; }
+.preventive-success { color: #276b5c; }
+.preventive-success a { text-decoration: underline; font-weight: 700; }
+@media (max-width: 650px) { .preventive-fields { grid-template-columns: 1fr; } .preventive-wide, .preventive-machine-pages { grid-column: auto; } }
